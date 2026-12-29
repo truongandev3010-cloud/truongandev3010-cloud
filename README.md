@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,100:6c3483&height=220&section=header&text=Hi,%20I'm%20Eddy&fontColor=ffffff&fontSize=56&fontAlignY=38&desc=Frontend%20Developer%20%C2%B7%20SAP%20MDG%20%C2%B7%20HR%20%26%20ERP&descAlignY=58&descSize=20" alt="Hi, I'm Eddy" />
-</p>
+
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=truongandev3010-cloud&label=Visits&color=brightgreen&style=flat" alt="Visits" />
