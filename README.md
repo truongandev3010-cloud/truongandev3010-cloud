@@ -20,14 +20,14 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Frontend Developer** with **4+ years of experience** building enterprise-grade software, from HR and ERP systems to **SAP Master Data Governance (MDG)**.
+I'm a **Software Engineer** with **4+ years of experience** building enterprise-grade software, from HR and ERP systems to **SAP Master Data Governance (MDG)**.
 
 I enjoy transforming complex business requirements into intuitive, reliable, and maintainable user interfaces. I'm also comfortable working across the backend when a feature requires it.
 
 ```typescript
 const an = {
   location: "Ho Chi Minh City, Vietnam 🇻🇳",
-  role: "Frontend Developer",
+  role: "Software Engineer",
   experience: "4+ years",
   domain: ["HR", "ERP", "SAP MDG"],
   focus: ["SAPUI5", "Vue.js", "TypeScript"],
